@@ -22,5 +22,9 @@ export INVPORIS_OPENFIGI_API_KEY=$(cat ~/.figi_api_key)
 # Pi
 export PATH="$HOME/.local/bin:$PATH"
 
+# opencode
+export PATH=/home/casper/.opencode/bin:$PATH
+export PATH="$HOME/.opencode/bin:$PATH"
+
 # Set file descriptor limit
 ulimit -n 65536
